@@ -58,3 +58,4 @@ ml-production-ecosystem/.rules/
 ml-production-ecosystem/AGENTS.md
 # Local Pi runtime state
 .atl/
+.pi/

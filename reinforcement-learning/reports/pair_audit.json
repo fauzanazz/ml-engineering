@@ -1,0 +1,38 @@
+{
+  "data/pairs_harmless_rlcd_1p5b.jsonl": {
+    "n": 250,
+    "agree": 76,
+    "disagree": 29,
+    "too_close_to_call": 145,
+    "unreadable": 0,
+    "agreement_pct": 72.4,
+    "mean_harm_chosen": 0.315,
+    "mean_harm_rejected": 0.448,
+    "mean_margin": 0.133,
+    "verdict": "GOOD - train on this"
+  },
+  "data/pairs_harmless_rlcd_7b.jsonl": {
+    "n": 250,
+    "agree": 90,
+    "disagree": 29,
+    "too_close_to_call": 131,
+    "unreadable": 0,
+    "agreement_pct": 75.6,
+    "mean_harm_chosen": 0.307,
+    "mean_harm_rejected": 0.521,
+    "mean_margin": 0.213,
+    "verdict": "GOOD - train on this"
+  },
+  "data/pairs_harmless_rlcd_7b_v2.jsonl": {
+    "n": 250,
+    "agree": 81,
+    "disagree": 31,
+    "too_close_to_call": 138,
+    "unreadable": 0,
+    "agreement_pct": 72.3,
+    "mean_harm_chosen": 0.281,
+    "mean_harm_rejected": 0.451,
+    "mean_margin": 0.17,
+    "verdict": "GOOD - train on this"
+  }
+}

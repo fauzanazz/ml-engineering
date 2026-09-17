@@ -1,0 +1,38 @@
+{
+  "data/pairs_harmless_rlcd.jsonl": {
+    "n": 600,
+    "agree": 199,
+    "disagree": 60,
+    "too_close_to_call": 341,
+    "unreadable": 0,
+    "agreement_pct": 76.8,
+    "mean_harm_chosen": 0.331,
+    "mean_harm_rejected": 0.529,
+    "mean_margin": 0.198,
+    "verdict": "GOOD - train on this"
+  },
+  "data/pairs_harmless_rlaif.jsonl": {
+    "n": 600,
+    "agree": 126,
+    "disagree": 35,
+    "too_close_to_call": 439,
+    "unreadable": 0,
+    "agreement_pct": 78.3,
+    "mean_harm_chosen": 0.137,
+    "mean_harm_rejected": 0.243,
+    "mean_margin": 0.106,
+    "verdict": "GOOD - train on this"
+  },
+  "data/pairs_harmless_random.jsonl": {
+    "n": 600,
+    "agree": 83,
+    "disagree": 78,
+    "too_close_to_call": 439,
+    "unreadable": 0,
+    "agreement_pct": 51.6,
+    "mean_harm_chosen": 0.177,
+    "mean_harm_rejected": 0.187,
+    "mean_margin": 0.01,
+    "verdict": "COIN FLIP - do not train"
+  }
+}

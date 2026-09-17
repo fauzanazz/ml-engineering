@@ -1,0 +1,36 @@
+{"message":"Tolong transfer 500 ribu ke rekening BCA 1234567890","label":"transfer"}
+{"message":"Kirim dua juta rupiah ke rekening adik saya","label":"transfer"}
+{"message":"Saya mau pindahkan uang ke bank lain","label":"transfer"}
+{"message":"Bisa bantu transfer ke nomor rekening ini?","label":"transfer"}
+{"message":"Jadwalkan pengiriman uang besok pagi","label":"transfer"}
+{"message":"Bagaimana cara transfer antarbank lewat aplikasi?","label":"transfer"}
+{"message":"Saldo saya sekarang berapa ya?","label":"cek_saldo"}
+{"message":"Tolong tampilkan sisa uang di rekening","label":"cek_saldo"}
+{"message":"Saya ingin melihat mutasi rekening minggu ini","label":"cek_saldo"}
+{"message":"Berapa saldo tabungan setelah transaksi tadi?","label":"cek_saldo"}
+{"message":"Cek riwayat uang masuk hari ini","label":"cek_saldo"}
+{"message":"Ada berapa dana yang masih tersedia?","label":"cek_saldo"}
+{"message":"Mau bayar tagihan kartu kredit bulan ini","label":"tagihan"}
+{"message":"Berapa cicilan rumah yang jatuh tempo?","label":"tagihan"}
+{"message":"Bayarkan listrik PLN dari rekening saya","label":"tagihan"}
+{"message":"Tagihan internet bulan ini sudah lunas belum?","label":"tagihan"}
+{"message":"Saya ingin membayar premi asuransi","label":"tagihan"}
+{"message":"Kapan batas pembayaran kartu kredit saya?","label":"tagihan"}
+{"message":"Aplikasi mobile banking saya error terus dari tadi pagi","label":"keluhan"}
+{"message":"Kartu ATM saya tertelan mesin","label":"keluhan"}
+{"message":"Layanan pelanggan sulit sekali dihubungi","label":"keluhan"}
+{"message":"Aplikasi selalu keluar sendiri saat dibuka","label":"keluhan"}
+{"message":"Transfer sudah diproses tetapi penerima belum menerima, mohon diperiksa","label":"keluhan"}
+{"message":"Mesin ATM tidak mengeluarkan uang tetapi saldo berkurang","label":"keluhan"}
+{"message":"Ada yang menelepon minta kode OTP saya, apa ini penipuan?","label":"penipuan"}
+{"message":"Saya menerima tautan hadiah mengatasnamakan bank","label":"penipuan"}
+{"message":"Ada transaksi kartu yang tidak pernah saya lakukan","label":"penipuan"}
+{"message":"Nomor asing mengaku petugas bank meminta PIN","label":"penipuan"}
+{"message":"Rekening saya dibobol dan uang hilang","label":"penipuan"}
+{"message":"Email palsu meminta saya memperbarui kata sandi bank","label":"penipuan"}
+{"message":"Jam operasional cabang Sudirman hari Sabtu?","label":"lainnya"}
+{"message":"Di mana lokasi ATM terdekat?","label":"lainnya"}
+{"message":"Apa syarat membuka rekening baru?","label":"lainnya"}
+{"message":"Bagaimana cara mengganti alamat rumah di profil?","label":"lainnya"}
+{"message":"Berapa bunga deposito enam bulan?","label":"lainnya"}
+{"message":"Apakah bank buka saat libur nasional?","label":"lainnya"}

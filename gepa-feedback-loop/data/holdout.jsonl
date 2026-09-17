@@ -1,0 +1,18 @@
+{"message":"Transfer ke rekening tujuan gagal tiga kali, saya harus bagaimana?","label":"transfer"}
+{"message":"Kirimkan Rp750.000 ke rekening Mandiri milik Rani","label":"transfer"}
+{"message":"Saya perlu memindahkan dana dari tabungan ke giro","label":"transfer"}
+{"message":"Kenapa saldo saya lebih sedikit setelah tarik tunai kemarin?","label":"cek_saldo"}
+{"message":"Tampilkan mutasi rekening untuk bulan Juni","label":"cek_saldo"}
+{"message":"Berapa dana masuk ke rekening saya hari ini?","label":"cek_saldo"}
+{"message":"Saya komplain karena nominal tagihan kartu kredit terasa terlalu besar","label":"tagihan"}
+{"message":"Tolong lunasi tagihan air sebelum jatuh tempo","label":"tagihan"}
+{"message":"Cicilan kendaraan bulan ini berapa?","label":"tagihan"}
+{"message":"Transfer saya berstatus berhasil tapi uang belum sampai sejak kemarin","label":"keluhan"}
+{"message":"Login selalu gagal walaupun kata sandi sudah benar","label":"keluhan"}
+{"message":"ATM menolak kartu saya tanpa alasan","label":"keluhan"}
+{"message":"Saldo mendadak berkurang karena pembelian yang tidak saya kenal","label":"penipuan"}
+{"message":"Pesan WhatsApp mengaku bank dan meminta foto KTP serta OTP","label":"penipuan"}
+{"message":"Saya terlanjur klik situs bank palsu, tolong amankan rekening","label":"penipuan"}
+{"message":"Bisakah saya mencetak buku tabungan di cabang mana saja?","label":"lainnya"}
+{"message":"Berapa biaya administrasi rekening per bulan?","label":"lainnya"}
+{"message":"Saya ingin mengganti nomor ponsel yang terdaftar","label":"lainnya"}

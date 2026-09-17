@@ -1,0 +1,28 @@
+[project]
+name = "rlcd-4090"
+version = "0.1.0"
+description = "Reinforcement Learning from Contrastive Distillation on a single RTX 4090"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "torch",
+    "transformers",
+    "trl",
+    "peft",
+    "datasets",
+    "accelerate",
+]
+
+# vLLM is deliberately NOT listed here. It pins its own torch build and fights
+# with the training stack. On the GPU box it lives in a separate environment
+# (.venv-gen); see scripts/bootstrap_remote.sh.
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/rlcd"]
+
+[tool.ruff]
+line-length = 100

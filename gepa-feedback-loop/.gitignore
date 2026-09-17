@@ -1,0 +1,5 @@
+.env
+artifacts/
+reports/
+__pycache__/
+.pytest_cache/

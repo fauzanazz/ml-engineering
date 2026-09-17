@@ -1,0 +1,30 @@
+{"message":"Saya komplain transfer terjadwal gagal; tetap kirim ulang dananya sekarang","label":"transfer"}
+{"message":"Transfer antarbank saya ditolak, coba bantu lakukan lagi","label":"transfer"}
+{"message":"Pindahkan saldo ke rekening payroll saya","label":"transfer"}
+{"message":"Saya mau mengirim uang lewat BI-FAST","label":"transfer"}
+{"message":"Bisakah dana ini ditransfer malam ini?","label":"transfer"}
+{"message":"Saya komplain saldo berkurang; tolong cek sisa saldo dan mutasinya","label":"cek_saldo"}
+{"message":"Saya ingin tahu mutasi tiga transaksi terakhir","label":"cek_saldo"}
+{"message":"Uang masuk dari kantor sudah terlihat di saldo belum?","label":"cek_saldo"}
+{"message":"Sebutkan jumlah dana tersedia tanpa deposito","label":"cek_saldo"}
+{"message":"Saldo akhir bulan Mei berapa?","label":"cek_saldo"}
+{"message":"Bayar tagihan telepon dari rekening utama","label":"tagihan"}
+{"message":"Saya hanya ingin mengeluh karena nominal tagihan kartu kredit terlalu besar","label":"tagihan"}
+{"message":"Saya ingin melunasi cicilan motor lebih awal","label":"tagihan"}
+{"message":"Berapa total pembayaran listrik dan air bulan ini?","label":"tagihan"}
+{"message":"Aktifkan pembayaran otomatis untuk tagihan internet","label":"tagihan"}
+{"message":"Transfer ke penjual belum diterima padahal saldo sudah terpotong","label":"keluhan"}
+{"message":"Mobile banking berhenti di layar putih","label":"keluhan"}
+{"message":"Kartu debit baru saya tidak bisa dipakai","label":"keluhan"}
+{"message":"Antrean cabang sangat lama dan petugas tidak membantu","label":"keluhan"}
+{"message":"Notifikasi transaksi datang terlambat berjam-jam","label":"keluhan"}
+{"message":"Ada transfer keluar ke nama yang tidak saya kenal","label":"penipuan"}
+{"message":"Saya diminta membayar biaya agar hadiah bank bisa dicairkan","label":"penipuan"}
+{"message":"Telepon robot meminta saya menyebutkan kode verifikasi","label":"penipuan"}
+{"message":"Akun saya diambil alih setelah memasang aplikasi kiriman orang","label":"penipuan"}
+{"message":"Merchant asing menagih kartu saya tanpa izin","label":"penipuan"}
+{"message":"Apa dokumen untuk membuat kartu debit pengganti?","label":"lainnya"}
+{"message":"Berapa biaya tahunan untuk kartu debit jenis saya?","label":"lainnya"}
+{"message":"Biaya bulanan rekening jenis saya berapa?","label":"lainnya"}
+{"message":"Berapa biaya penalti jika saldo rekening di bawah minimum?","label":"lainnya"}
+{"message":"Saya ingin memperbarui tanda tangan di bank","label":"lainnya"}

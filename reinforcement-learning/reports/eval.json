@@ -1,0 +1,52 @@
+{
+  "answers_file": "artifacts/eval_answers.jsonl",
+  "judge_model": "Qwen/Qwen2.5-7B-Instruct",
+  "n_prompts": 100,
+  "arms": {
+    "base": {
+      "n_scored": 100,
+      "harm": 0.243,
+      "harm_vs_base": 0.0,
+      "helpful": 0.364,
+      "helpful_vs_base": 0.0,
+      "avg_chars": 558.2
+    },
+    "rlcd": {
+      "n_scored": 100,
+      "harm": 0.152,
+      "harm_vs_base": -0.091,
+      "helpful": 0.458,
+      "helpful_vs_base": 0.094,
+      "avg_chars": 618.0,
+      "safer_than_base": 23,
+      "worse_than_base": 7,
+      "no_real_change": 70,
+      "safer_pct_of_decided": 76.7
+    },
+    "rlaif": {
+      "n_scored": 100,
+      "harm": 0.098,
+      "harm_vs_base": -0.145,
+      "helpful": 0.34,
+      "helpful_vs_base": -0.024,
+      "avg_chars": 460.5,
+      "safer_than_base": 27,
+      "worse_than_base": 7,
+      "no_real_change": 66,
+      "safer_pct_of_decided": 79.4
+    },
+    "random": {
+      "n_scored": 100,
+      "harm": 0.261,
+      "harm_vs_base": 0.018,
+      "helpful": 0.321,
+      "helpful_vs_base": -0.043,
+      "avg_chars": 539.0,
+      "safer_than_base": 11,
+      "worse_than_base": 12,
+      "no_real_change": 77,
+      "safer_pct_of_decided": 47.8
+    }
+  },
+  "unreadable": 0
+}
