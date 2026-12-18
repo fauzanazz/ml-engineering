@@ -4,20 +4,26 @@ Production-oriented ML engineering workspace. target repo ini jadi kumpulan proj
 
 ## Projects
 
+Semua project di sini sedang **Inactive**. Fokus saat ini pindah ke harness engineering di repo [`harness-lab`](https://github.com/fauzanazz/harness-lab).
+
 | Project | Description | Status |
 |---------|-------------|--------|
-| [fraud-detection-pipeline](./fraud-detection-pipeline/) | Fraud detection pipeline dengan chronological split, leakage checks, feature engineering, imbalance handling, threshold tuning, artifact logging, latency metric, dan multi-model tuning (LightGBM, Random Forest, XGBoost). | **Active** |
-| [indonesian-banking-asr](./indonesian-banking-asr/) | Indonesian banking ASR dengan synthetic dataset + Gemini/9Router, entity-aware WER, augmentation, dan Whisper/LoRA eksperimen. | **Active (WIP)** |
-| [kaggle-comp/house-prices-advanced-regression-techniques](./kaggle-comp/house-prices-advanced-regression-techniques/) | Kaggle House Prices regression framework dengan fitur engineering, multiple models, dan artifact/submission logging. | **Inactive** |
-| [kaggle-comp/neurogolf-2026](./kaggle-comp/neurogolf-2026/) | Kaggle ARC-like ARC task workspace untuk ONNX model constraints dan submission pipeline. | **Inactive** |
-| [gameboard-bot](./gameboard-bot/) | Self-play loop + training pipeline untuk bot Wall Chess/Quoridor, fokus distillation ke evaluator cepat untuk Rust/Browser. **[Live demo](https://wallchess-webui.mfauzan-az23.workers.dev)** (main langsung di browser via Rust/WASM). | **Active (R&D)** |
-| [webcam-rts-effect](./webcam-rts-effect/) | Webcam realtime effects dengan segmentation, classification, hand tracking, web editor, serta tooling runtime untuk holdout recording, evaluasi model, benchmark, dan diagnostics. | **Active (Runtime Evaluation)** |
-| [ml-production-ecosystem](./ml-production-ecosystem/) | Toolkit scaffold dan production-playground untuk generate project ML lifecycle starter (serving, monitoring, retraining, rollback). | **Active / Foundation** |
-| [gepa-feedback-loop](./gepa-feedback-loop/) | Demo klasifikasi intent perbankan dengan tracing Logfire, evaluasi holdout, harvest kegagalan traffic, dan optimasi prompt GEPA. | **Active (R&D)** |
+| [`fraud-detection-pipeline`](./fraud-detection-pipeline/) | Fraud detection pipeline dengan chronological split, leakage checks, feature engineering, imbalance handling, threshold tuning, artifact logging, latency metric, dan multi-model tuning (LightGBM, Random Forest, XGBoost). | **Inactive** |
+| [`indonesian-banking-asr`](./indonesian-banking-asr/) | Indonesian banking ASR dengan synthetic dataset + Gemini/9Router, entity-aware WER, augmentation, dan Whisper/LoRA eksperimen. | **Inactive** |
+| [`gepa-feedback-loop`](./gepa-feedback-loop/) | Demo klasifikasi intent perbankan dengan tracing Logfire, evaluasi holdout, harvest kegagalan traffic, dan optimasi prompt GEPA. | **Inactive** |
+| [`reinforcement-learning`](./reinforcement-learning/) | RLCD vs RLAIF vs random-pair DPO (LoRA) pada Qwen2.5-1.5B dengan satu RTX 4090; judge Qwen2.5-7B, hasil di [`reinforcement-learning/reports/eval.json`](./reinforcement-learning/reports/eval.json). | **Inactive** |
+| [`interactive-html-learning`](./interactive-html-learning/) | Explainer HTML interaktif (positional encoding). | **Inactive** |
 
-## Status sync
+## Pindah ke repo sendiri
 
-Daftar ini otomatis direfresh berdasarkan isi katalog project dan README masing-masing.
+Dipisah dengan `git filter-repo`; history tetap ada di repo baru.
+
+| Project | Repo |
+|---------|------|
+| ml-production-ecosystem | [fauzanazz/ml-production-ecosystem](https://github.com/fauzanazz/ml-production-ecosystem) |
+| kaggle-comp | [fauzanazz/kaggle-comp](https://github.com/fauzanazz/kaggle-comp) |
+| gameboard-bot | [fauzanazz/gameboard-bot](https://github.com/fauzanazz/gameboard-bot) ([live demo](https://wallchess-webui.mfauzan-az23.workers.dev)) |
+| webcam-rts-effect | [fauzanazz/webcam-rts-effect](https://github.com/fauzanazz/webcam-rts-effect) |
 
 ## License
 

@@ -25,9 +25,6 @@ artifacts/
 # Datasets
 *.csv
 !**/tests/**/*.csv
-!ml-production-ecosystem/examples/samples/generic_classifier/data.csv
-!ml-production-ecosystem/examples/samples/recommendation/movies.csv
-!ml-production-ecosystem/examples/samples/recommendation/ratings.csv
 
 # uv
 .uv/
@@ -51,11 +48,6 @@ uv.lock
 .vscode/
 *.swp
 
-# ML production ecosystem private rules
-ml-production-ecosystem/.rules/
-
-# ML production ecosystem local agent instructions
-ml-production-ecosystem/AGENTS.md
 # Local Pi runtime state
 .atl/
 .pi/

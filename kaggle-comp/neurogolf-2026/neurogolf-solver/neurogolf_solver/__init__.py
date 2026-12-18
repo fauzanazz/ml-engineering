@@ -1,1 +1,0 @@
-"""neurogolf-solver Kaggle scaffold."""

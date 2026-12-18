@@ -1,4 +1,0 @@
-project: {{project_name}}
-preset: kaggle
-target_column: target
-metric: rmse
