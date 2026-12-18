@@ -12,7 +12,6 @@ Semua project di sini sedang **Inactive**. Fokus saat ini pindah ke harness engi
 | [`indonesian-banking-asr`](./indonesian-banking-asr/) | Indonesian banking ASR dengan synthetic dataset + Gemini/9Router, entity-aware WER, augmentation, dan Whisper/LoRA eksperimen. | **Inactive** |
 | [`gepa-feedback-loop`](./gepa-feedback-loop/) | Demo klasifikasi intent perbankan dengan tracing Logfire, evaluasi holdout, harvest kegagalan traffic, dan optimasi prompt GEPA. | **Inactive** |
 | [`reinforcement-learning`](./reinforcement-learning/) | RLCD vs RLAIF vs random-pair DPO (LoRA) pada Qwen2.5-1.5B dengan satu RTX 4090; judge Qwen2.5-7B, hasil di [`reinforcement-learning/reports/eval.json`](./reinforcement-learning/reports/eval.json). | **Inactive** |
-| [`interactive-html-learning`](./interactive-html-learning/) | Explainer HTML interaktif (positional encoding). | **Inactive** |
 
 ## Pindah ke repo sendiri
 
